@@ -3,6 +3,15 @@
   "app": "Persona",
   "versions": [
     {
+      "version": "1.20.5",
+      "build": 216,
+      "date": "2026-11-29",
+      "title": "Bug fixes and improvements",
+      "summary": "Sharing and sync between your devices are more reliable.",
+      "announce": false,
+      "highlights": []
+    },
+    {
       "version": "1.20.4",
       "build": 215,
       "date": "2026-11-23",
