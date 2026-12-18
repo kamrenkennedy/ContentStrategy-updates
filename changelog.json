@@ -3,6 +3,15 @@
   "app": "Persona",
   "versions": [
     {
+      "version": "1.20.6",
+      "build": 217,
+      "date": "2026-12-18",
+      "title": "Bug fixes and improvements",
+      "summary": "Saving, sharing and sync are steadier, and recovering a post tells you clearly what couldn't come back.",
+      "announce": false,
+      "highlights": []
+    },
+    {
       "version": "1.20.5",
       "build": 216,
       "date": "2026-11-29",

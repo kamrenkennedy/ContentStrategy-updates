@@ -15,6 +15,22 @@
           the v1.0.15 ship that resolves both regressions is the next entry.
         -->
         <item>
+            <title>Version 1.20.6</title>
+            <pubDate>Fri, 18 Dec 2026 20:30:00 GMT</pubDate>
+            <sparkle:version>217</sparkle:version>
+            <sparkle:shortVersionString>1.20.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<h2>Bug fixes and improvements</h2>
+<p>Saving, sharing and sync are steadier, and recovering a post tells you clearly what couldn't come back.</p>
+]]></description>
+            <enclosure
+                url="https://github.com/kamrenkennedy/ContentStrategy-updates/releases/download/v1.20.6/Persona-1.20.6.zip"
+                length="52005675"
+                type="application/octet-stream"
+                sparkle:edSignature="uh6irbEV3ZKZEzLH6sJIh1T6nAZeD9dHn0Wr68dj0SjkL27jMEVL6fSb5u+qAYIq69z7+Y315Xn0tnhy4vr3Cg==" />
+        </item>
+        <item>
             <title>Version 1.20.5</title>
             <pubDate>Mon, 30 Nov 2026 04:49:07 GMT</pubDate>
             <sparkle:version>216</sparkle:version>
